@@ -57,3 +57,10 @@ It provides:
 ## Quick Start
 
 Set up the project, configure the database, and log in as admin. After that, you can add authors and their books.
+
+
+## about me 
+
+
+
+I am Nakul, a Laravel developer with 8 months of hands-on experience in building full-stack web applications. I have worked on projects including an HRMS system, E-commerce platform, CRM application, and a Customer & Supplier Ledger (Bahi Khata) system. I have developed scalable backend modules using Laravel, designed responsive UI with Blade templates, and managed efficient data handling with MySQL. My experience includes implementing secure authentication, role-based dashboards, dynamic CRUD operations, and integrating features like payroll, bulk attendance, product management, Razorpay payments, and ticketing systems. I have also focused on performance optimization through SQL tuning, caching, and responsive design to ensure smooth and efficient user experiences.
