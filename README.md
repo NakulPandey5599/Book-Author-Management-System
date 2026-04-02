@@ -6,7 +6,7 @@ It provides:
 - Public pages to browse authors and books
 - Admin panel (after login) to manage authors and books (CRUD)
 - Seeded demo admin user for quick testing
-- used laravel brezze for admin auth 
+- used Laravel Breeze for admin auth 
 
 ## Requirements
 - PHP 8.2+
